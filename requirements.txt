@@ -1,0 +1,22 @@
+# Core dependencies
+fastapi==0.104.1
+uvicorn==0.24.0
+pydantic==2.5.0
+python-dotenv==1.0.0
+
+# RAG system
+langchain==0.0.354
+langchain-community==0.0.10
+faiss-cpu==1.7.4
+sentence-transformers==2.2.2
+google-generativeai==0.3.2
+
+
+# PDF processing
+pypdf==3.17.0
+
+# Optional (for Streamlit demo)
+streamlit==1.28.0
+speechrecognition==3.10.0
+audio-recorder-streamlit==0.0.6
+pyaudio==0.2.11

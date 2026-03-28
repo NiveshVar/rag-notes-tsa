@@ -1,0 +1,32 @@
+# Environment & Secrets
+.env
+.venv/
+venv/
+env/
+*.env
+
+# RAG Database & Large Binary Files
+faiss_index/
+chroma_db/
+faiss_index.index
+*.faiss
+*.pkl
+
+# Project Data
+data/
+data_test/
+
+# Application Specifics
+.streamlit/
+! .streamlit/config.toml
+__pycache__/
+*.pyc
+*.py[cod]
+*$py.class
+
+# IDE & OS Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
